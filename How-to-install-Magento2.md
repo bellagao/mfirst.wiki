@@ -19,7 +19,7 @@ https://marketplace.magento.com/customer/accessKeys/
 ## Faced Error:
 ### Error1：https://mage2.pro/t/topic/6177
 _Unable to apply data patch Magento\Theme\Setup\Patch\Data\RegisterThemes for module Magento_Theme» in Magento_
-Update code:
+Update code in the file: /magento/vendor/magento/framework/Image/Adapter/Gd2.php
 `if ($url && isset($url['scheme']) && !in_array($url['scheme'], $allowed_schemes)) {`
 to
 `if ($url && isset($url['scheme']) && !in_array($url['scheme'], $allowed_schemes) && !file_exists($filename)) {`
